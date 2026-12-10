@@ -1599,7 +1599,44 @@ AVAILABLE_MODELS = {
             "max_prompt_length": 8000
         }
     ],
-    "video": [],
+    "video": [
+        {
+            "id": "seedance_2_5",
+            "name": "Seedance 2.5",
+            "description": "Seedance 2.5 by BytePlus - 720p:10sn",
+            "credit": 5,
+            "supports_start_frame": True,
+            "supports_end_frame": True,
+            "supports_reference_images": False,
+            "max_reference_images": 0,
+            "supported_modes": ["TextToVideo", "ImageToVideo"],
+            "supported_frame_modes": ["single", "startend"],
+            "supported_sizes": ["16:9", "9:16", "1:1", "4:3", "3:4"],
+            "supported_durations_by_resolution": {
+                "720p": list(range(4, 11)),
+                "480p": list(range(4, 16)),
+            },
+            "supported_durations": list(range(4, 16)),
+            "supported_resolutions": ["480p", "720p"],
+            "supported_resolutions_by_mode": {
+                "ImageToVideo": ["720p"],
+                "TextToVideo": ["480p", "720p"],
+            },
+            "constraints": [
+                {"if": {"resolution": "720p"}, "then": {"duration": list(range(4, 11))}},
+                {"if": {"resolution": "480p"}, "then": {"duration": list(range(4, 16))}},
+            ],
+            "default_size": "16:9",
+            "default_resolution": "720p",
+            "default_duration": 5,
+            "duration_config": {'type': 'continuous', 'min': 4, 'max': 15, 'step': 1, 'default': 5},
+            "duration_config_by_resolution": {
+                "720p": {'type': 'continuous', 'min': 4, 'max': 10, 'step': 1, 'default': 5},
+                "480p": {'type': 'continuous', 'min': 4, 'max': 15, 'step': 1, 'default': 5},
+            },
+            "max_prompt_length": 20000
+        }
+    ],
     "tts": [],
     "music": []
 }
