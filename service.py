@@ -4043,7 +4043,7 @@ def process_image_task(task_id, params, api_key_id):
             dec_metadata = result.get("decryption_metadata")
             token_data_dict = {
                 "member_token": current_token,
-                "raw_result_url": video_file or (completed_files[0] if completed_files else None),
+                "raw_result_url": completed_files[0] if completed_files else None,
             }
             if dec_metadata:
                 token_data_dict.update({
@@ -4290,6 +4290,7 @@ def process_video_task(task_id, params, api_key_id):
             dec_metadata = result.get("decryption_metadata")
             token_data_dict = {
                 "member_token": current_token,
+                "raw_result_url": video_file or (completed_files[0] if completed_files else None),
             }
             if dec_metadata:
                 token_data_dict.update({
