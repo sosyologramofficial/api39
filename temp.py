@@ -87,7 +87,7 @@ WHITELIST_DOMAINS = [
     #"lizshealthytabla.com",
     #"nutritionstrippeda.com",
     #"thehealthymavena.com",
-    "thekitchna.com",
+    #"thekitchna.com",
     "verywellfita.com",
 ]
 
