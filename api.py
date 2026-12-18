@@ -9,7 +9,7 @@ from flask_cors import CORS
 import requests
 import database as db
 import service
-
+#
 app = Flask(__name__)
 CORS(app)
 
